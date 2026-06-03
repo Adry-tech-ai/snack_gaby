@@ -1,0 +1,26 @@
+.categoriaContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #FBDBD8;
+    width: 280;
+    height: 64;
+    gap: 8;
+}
+.categoriaContainer:last-child {
+    height: 47px;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+.tituloContainer{
+    height: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #281716;
+}
+.estrellasContainer{
+    display: flex;
+    gap: 4px;
+}

@@ -1,0 +1,26 @@
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    height: 100vh;
+    padding: 24px 16px 96px 16px;
+    gap: 24px;
+}
+.checkContainer{
+    display: flex;
+    flex-direction: column;
+    height: 290px;
+    width: 328px;
+    border: 1px solid #EDEEEF;
+    border-radius: 12px;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.textoPedidoRegistrado{
+    font-size: 24px;
+    color: #954A00;
+    font-weight: 700;
+}

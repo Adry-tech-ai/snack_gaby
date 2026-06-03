@@ -1,0 +1,22 @@
+.encabezadoContainer{
+    display: flex;
+    height: 52px;
+    width: 360px;
+    justify-content: center;
+    align-items: center;
+    background-color: #F8F9FA;
+    padding: 0 16px;
+}
+.logoContainer{
+    position: absolute;
+    left: 16px;
+}
+.logoContainer:hover{
+    cursor: pointer;
+}
+.textoTitulo{
+    font-size: 22px;
+    font-weight: bolder;
+    color: #B20112;
+    letter-spacing: -0.22px;
+}

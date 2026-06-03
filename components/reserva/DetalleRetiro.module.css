@@ -1,0 +1,19 @@
+.detalleContainer{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 328px;
+    height: 65px;
+    gap: 16px;
+    padding: 10px 20px;
+}
+.textoTitulo{
+    color: #5C403D;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.textoDescripcion{
+    color: black;
+    font-size: 14px;
+}

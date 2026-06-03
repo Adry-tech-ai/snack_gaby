@@ -1,0 +1,46 @@
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    height: 100vh;
+    gap: 24px;
+    padding: 24px 16px;
+}
+.detallesContainer{
+    padding-top: 8px;
+    width: 328px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.textoTitulo{
+    font-size: 30px;
+    font-weight: 600;
+    color: #954A00;
+}
+.ubicacionContainer{
+    display: flex;
+    flex-direction: row;
+    height: 64px;
+    background-color: #F3F4F5;
+    border: 2px solid #E5BDB9;
+    gap: 16px;
+    border-radius: 12;
+    padding: 18px 20px;
+}
+.negocioNombre{
+    display: flex;
+    width: 157px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #5C403D;
+    align-items: center;
+    justify-content: left;
+}
+.textoMapa{
+    color: #5C403D;
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 600;
+}
