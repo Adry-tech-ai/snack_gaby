@@ -1,0 +1,30 @@
+.informacion {
+  display: flex;
+  flex-direction: column;
+}
+
+.titulo {
+  margin: 0;
+  color: #20242a;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.28;
+}
+
+.descripcion {
+  margin: 8px 0 0;
+  color: #4d4038;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.precio {
+  margin: 28px 0 24px;
+  color: #8a4f00; 
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  text-align: right;
+}

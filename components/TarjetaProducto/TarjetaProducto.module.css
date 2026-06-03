@@ -1,0 +1,14 @@
+.tarjeta {
+  overflow: hidden;
+  border: 1px solid #e0b98f;
+  border-radius: 10px;
+  background-color: #f7f8fa;
+  box-shadow: 0 1px 2px rgba(226, 208, 208, 0.04);
+  width: 50%;
+  max-width: 260px;
+  width: 100%;
+}
+
+.cuerpo {
+  padding: 12px; 
+}

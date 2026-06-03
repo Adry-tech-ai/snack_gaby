@@ -1,0 +1,12 @@
+.frame {
+  width: min(100%, 332px);
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 380px) {
+  .frame {
+    width: 100%;
+    padding-inline: 12px;
+  }
+}

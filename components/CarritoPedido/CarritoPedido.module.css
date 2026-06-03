@@ -1,0 +1,13 @@
+.carrito {
+  width: 328px;
+  overflow: hidden;
+  border: 1px solid #dbc2ad;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.lista {
+  width: 100%;
+  max-height: 250px;
+  overflow-y:scroll;
+}

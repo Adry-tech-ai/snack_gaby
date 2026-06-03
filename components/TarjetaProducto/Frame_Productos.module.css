@@ -1,0 +1,6 @@
+.frame-productos{
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+}

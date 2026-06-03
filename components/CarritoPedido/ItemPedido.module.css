@@ -1,0 +1,96 @@
+.item {
+  position: relative;
+  min-height: 139px;
+  padding: 25px 17px 12px;
+  border-bottom: 1px solid #dbc2ad;
+}
+
+.informacion {
+  padding-right: 55px;
+}
+
+.nombre {
+  margin: 0;
+  color: #20242a;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.detalle {
+  margin: 6px 0 0;
+  color: #4d4038;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.precio {
+  margin: 18px 0 0;
+  color: #20242a;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.imagenContenedor {
+  position: absolute;
+  top: 27px;
+  right: 17px;
+  width: 36px;
+  height: 36px;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: #ffb23f;
+}
+
+.imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.controles {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 24px 1fr 24px;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.botonCantidad {
+  width: 22px;
+  height: 22px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff9200;
+  color: #20242a;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 20px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botonCantidad:hover {
+  background-color: #f28400;
+}
+
+.cantidad {
+  justify-self: center;
+  width: 45px;
+  height: 21px;
+  border: 1px solid #e4e4e4;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #20242a;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

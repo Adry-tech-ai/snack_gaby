@@ -1,0 +1,74 @@
+.resumen {
+  padding: 27px 17px 16px;
+}
+
+.accionesSecundarias {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 31px;
+}
+
+.botonSecundario {
+  height: 29px;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cancelar {
+  padding: 0 7px;
+  background-color: #fa3b17;
+}
+
+.verResumen {
+  padding: 0 8px;
+  background-color: #ff9200;
+}
+
+.total {
+  padding-top: 8px;
+  border-top: 1px solid #dbc2ad;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8a4f00;
+}
+
+.total span,
+.total strong {
+  font-size: 31px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.total strong {
+  text-align: right;
+}
+
+.botonConfirmar {
+  width: 100%;
+  height: 51px;
+  margin-top: 55px;
+  border: none;
+  border-radius: 7px;
+  background-color: #5ec65e;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.botonConfirmar:hover {
+  background-color: #50b950;
+}
+
+.botonConfirmar:active,
+.botonSecundario:active {
+  transform: scale(0.98);
+}

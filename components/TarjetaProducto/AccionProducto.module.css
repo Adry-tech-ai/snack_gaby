@@ -1,0 +1,27 @@
+.boton {
+  width: 100%;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #5ec65e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+  background-color: #50b950;
+}
+
+.boton:active {
+  transform: scale(0.98);
+}
+
+.boton:focus-visible {
+  outline: 3px solid rgba(94, 198, 94, 0.4);
+  outline-offset: 3px;
+}

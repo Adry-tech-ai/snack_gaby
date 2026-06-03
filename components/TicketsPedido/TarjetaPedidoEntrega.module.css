@@ -1,0 +1,32 @@
+.tarjeta {
+  width: 328px;
+  min-height: 308px;
+  overflow: hidden;
+  border-top: 5px solid #31b91a;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.22);
+}
+
+.contenido {
+  padding: 29px 36px 40px;
+}
+
+.acciones {
+  margin-top: 36px;
+}
+
+@media (max-width: 380px) {
+  .tarjeta {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .contenido {
+    padding: 24px 20px 28px;
+  }
+
+  .acciones {
+    margin-top: 28px;
+  }
+}

@@ -1,0 +1,55 @@
+.encabezado {
+  position: relative;
+  padding-bottom: 58px;
+  border-bottom: 1px solid #e7e8e9;
+}
+
+.textos {
+  padding-right: 92px;
+}
+
+.cliente {
+  margin: 0;
+  color: #191c1d;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.2px;
+}
+
+.orden {
+  margin: 14px 0 0;
+  color: #5f5e5e;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.hora {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: #554434;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+  .encabezado {
+    padding-bottom: 44px;
+  }
+
+  .cliente {
+    font-size: clamp(21px, 7vw, 25px);
+  }
+
+  .orden {
+    font-size: 13px;
+  }
+
+  .hora {
+    font-size: 12px;
+  }
+}
