@@ -2,6 +2,8 @@
   width: min(100%, 332px);
   display: flex;
   justify-content: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
 }
 
 @media (max-width: 380px) {

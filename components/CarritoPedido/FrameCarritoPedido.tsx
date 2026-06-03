@@ -9,7 +9,7 @@ const productos = [
     detalle: "No Onions",
     precio: "8.50",
     cantidad: 3,
-    imagen: "/cajero/burger_icon.svg",
+    imagen: "/cajero/burger_ico.svg",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const productos = [
     detalle: "No Onions",
     precio: "8.50",
     cantidad: 3,
-    imagen: "/cajero/burger_icon.svg",
+    imagen: "/cajero/burger_ico.svg",
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const productos = [
     detalle: "No Onions",
     precio: "8.50",
     cantidad: 3,
-    imagen: "/cajero/burger_icon.svg",
+    imagen: "/cajero/burger_ico.svg",
   },
 ];
 

@@ -7,7 +7,7 @@ interface EncabezadoPedidoProps {
 export function EncabezadoPedido({ cantidadItems }: EncabezadoPedidoProps) {
   return (
     <header className={styles.encabezado}>
-      <h2 className={styles.titulo}>Current Order</h2>
+      <h2 className={styles.titulo}>Orden actual</h2>
 
       <span className={styles.contador}>
         {cantidadItems} Items

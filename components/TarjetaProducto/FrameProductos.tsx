@@ -21,6 +21,22 @@ export default function FrameProductos() {
             precio={19.99}
             textoBoton="Agregar producto"
         />
+        <TarjetaProducto
+            imagen="/cajero/Burger.png"
+            titulo="Producto de Ejemplo"
+            descripcion="Descripción del producto de ejemplo"
+            moneda="Bs"
+            precio={19.99}
+            textoBoton="Agregar producto"
+        />
+        <TarjetaProducto
+            imagen="/cajero/Burger.png"
+            titulo="Producto de Ejemplo"
+            descripcion="Descripción del producto de ejemplo"
+            moneda="Bs"
+            precio={19.99}
+            textoBoton="Agregar producto"
+        />
     </div>
   )
 }
