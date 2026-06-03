@@ -1,0 +1,150 @@
+.screen {
+  min-height: auto; /* ✅ para que no empuje la bienvenida hacia abajo */
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  object-fit: cover;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin: 0;
+  color: #c40000;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 0;
+  color: #7a7a7a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 16px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4b4b4b;
+  margin-top: 4px;
+}
+
+.inputWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f3f3f3;
+  border-radius: 12px;
+  padding: 12px 12px;
+}
+
+.leftIcon {
+  color: #9a9a9a;
+  width: 22px;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #222;
+}
+
+.input::placeholder {
+  color: #caa1a1;
+}
+
+.eyeBtn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 10px;
+  color: #8a8a8a;
+}
+
+.forgot {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b35a00;
+}
+
+.submit {
+  margin-top: 8px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  border-radius: 14px;
+  padding: 14px 14px;
+  background: #ff9800;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 14px 30px rgba(255, 152, 0, 0.35);
+}
+
+.submitIcon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #7a7a7a;
+  font-weight: 600;
+}
+

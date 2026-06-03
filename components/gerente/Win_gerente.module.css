@@ -1,0 +1,17 @@
+.screen {
+  min-height: auto;   /* o quítalo */
+}
+/* components/gerente/Win_gerente.module.css */
+.winGerente {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;      /* separación entre frames */
+  padding: 16px;
+}
+
+.block {
+  border: 1px dashed rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
