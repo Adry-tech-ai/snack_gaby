@@ -1,0 +1,79 @@
+.card {
+  position: relative;
+
+  width: 180px;
+  height: 250px;
+
+  background: #f3f3f3;
+
+  border: 2px solid #e5c64d;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.titulo {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.imagen {
+  width: 110px;
+  height: 110px;
+
+  object-fit: contain;
+
+  margin: 0 auto;
+}
+
+.precio {
+  position: absolute;
+
+  right: 5px;
+  top: 95px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #a85c00;
+}
+
+.precio span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.precio strong {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.carrito {
+  position: absolute;
+
+  bottom: -12px;
+  right: -12px;
+
+  width: 48px;
+  height: 48px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #ffd11a;
+
+  font-size: 24px;
+  cursor: pointer;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}

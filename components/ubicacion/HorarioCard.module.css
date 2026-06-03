@@ -1,0 +1,58 @@
+.card {
+  width: 320px; /* ajusta según necesites */
+  margin: 15px auto;
+
+  background: #d9d9d9;
+  border: 1px solid #bdbdbd;
+  border-radius: 18px;
+
+  padding: 12px 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.left h3 {
+  color: #d62d2d;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.boton {
+  background: #11a800;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+
+  padding: 3px 10px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  width: max-content;
+}
+
+.right {
+  text-align: center;
+}
+
+.right p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.right span {
+  color: #777;
+  font-size: 16px;
+  font-weight: 500;
+}
