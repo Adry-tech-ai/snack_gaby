@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 95vw;
+  height: 52px;
+  background-color: #f5f5f5;
+}
+.site {
+  font-family: var(--font-rubik);
+  font-weight: bold;
+  font-size: 22px;
+  color: #B20112;
+}
