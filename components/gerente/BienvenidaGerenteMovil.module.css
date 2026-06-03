@@ -1,5 +1,5 @@
 .screen {
-  min-height: auto; /* ✅ */
+  min-height: auto; 
   background: #ffffff;
   display: flex;
   justify-content: center;

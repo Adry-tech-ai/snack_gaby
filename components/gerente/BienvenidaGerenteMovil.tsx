@@ -4,7 +4,7 @@ import styles from "./BienvenidaGerenteMovil.module.css";
 
 type Props = {
   nombre?: string;
-  /** Opcional, por si luego quieres navegar al panel */
+ 
   onEntrar?: () => void;
 };
 

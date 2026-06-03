@@ -1,0 +1,411 @@
+.screen {
+  min-height: 100svh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.headerLogo {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.headerTitle {
+  font-size: 18px;
+  font-weight: 900;
+  color: #c40000;
+}
+
+.body {
+  flex: 1;
+  padding: 6px 16px 90px; /* espacio por el tabbar */
+}
+
+.hola {
+  margin: 6px 0 4px;
+  color: #888;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.h1 {
+  margin: 0 0 14px;
+  font-size: 34px;
+  line-height: 1.05;
+  font-weight: 900;
+  color: #222;
+}
+
+/* Card big */
+.cardBig {
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px 14px 16px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.cardBigTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardBigLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: #444;
+  font-size: 14px;
+}
+
+.cardIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.cardBigDeco {
+  width: 86px;
+  height: 86px;
+  border-radius: 999px;
+  background: rgba(255, 152, 0, 0.14);
+  transform: translate(30px, -10px);
+}
+
+.cardBigAmount {
+  margin-top: 10px;
+  font-size: 30px;
+  font-weight: 900;
+  color: #a35a00;
+}
+
+.cardBigDelta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1aa34a;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.deltaArrow {
+  font-size: 14px;
+}
+
+/* Grid 2 */
+.grid2 {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.cardMini {
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.05);
+}
+
+.miniIconWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+}
+
+.miniIconOrange {
+  background: rgba(255, 152, 0, 0.18);
+}
+
+.miniIconYellow {
+  background: rgba(255, 193, 7, 0.25);
+}
+
+.miniIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.star {
+  font-size: 18px;
+  color: #b07a00;
+}
+
+.miniLabel {
+  font-size: 12px;
+  font-weight: 800;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.miniValue {
+  font-size: 26px;
+  font-weight: 900;
+  color: #222;
+}
+
+.miniValueSmall {
+  font-size: 14px;
+  font-weight: 900;
+  color: #222;
+}
+
+/* Row cards */
+.cardRow {
+  margin-top: 14px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.rowLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatarCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255, 152, 0, 0.18);
+  display: grid;
+  place-items: center;
+}
+
+.avatarIcon {
+  font-size: 18px;
+}
+
+.rowLabel {
+  font-size: 12px;
+  font-weight: 800;
+  color: #777;
+}
+
+.rowTitle {
+  font-size: 14px;
+  font-weight: 900;
+  color: #222;
+  margin-top: 2px;
+}
+
+.rowRight {
+  text-align: right;
+}
+
+.rowLabelRight {
+  font-size: 12px;
+  font-weight: 800;
+  color: #777;
+}
+
+.stars {
+  margin-top: 4px;
+  color: #b07a00;
+  letter-spacing: 2px;
+}
+
+/* Section headers */
+.sectionHeader {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+  color: #222;
+}
+
+.badgeTotal {
+  font-size: 11px;
+  font-weight: 900;
+  background: rgba(255, 152, 0, 0.22);
+  color: #a35a00;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.linkBtn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  font-weight: 900;
+  color: #ff9800;
+}
+
+/* Promo */
+.promoCard {
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.promoLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.promoIconWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 0, 0, 0.08);
+  display: grid;
+  place-items: center;
+}
+
+.promoTicket {
+  font-size: 18px;
+}
+
+.promoTitle {
+  font-size: 13px;
+  font-weight: 900;
+  color: #222;
+}
+
+.promoSub {
+  font-size: 11px;
+  font-weight: 800;
+  color: #777;
+  margin-top: 2px;
+}
+
+.badgeActive {
+  font-size: 11px;
+  font-weight: 900;
+  background: rgba(0, 200, 83, 0.18);
+  color: #0e7a33;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+/* Orders */
+.orderCard {
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.orderLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.orderStatus {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+}
+
+.statusOk {
+  background: rgba(0, 200, 83, 0.15);
+  color: #0e7a33;
+}
+
+.statusClock {
+  background: rgba(255, 152, 0, 0.18);
+  color: #a35a00;
+}
+
+.orderTitle {
+  font-size: 13px;
+  font-weight: 900;
+  color: #222;
+}
+
+.orderSub {
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #777;
+}
+
+.orderPrice {
+  font-size: 13px;
+  font-weight: 900;
+  color: #a35a00;
+}
+
+/* Tab bar */
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 78px;
+  background: #fff;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 10px 10px 12px;
+}
+
+.tabItem {
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #444;
+  cursor: pointer;
+}
+
+.tabIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.tabActive {
+  color: #ff9800;
+}
